@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.jai_ekta_sangh.twa",
+        "sha256_cert_fingerprints": ["D4:8A:BE:8C:97:A5:3B:A5:6A:75:00:96:C1:F3:D7:0D:1A:2F:2E:14:AC:68:F5:EA:8E:7E:DE:BD:66:40:D5:FB"]
+      }
+    }]
