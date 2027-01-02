@@ -1,0 +1,5 @@
+.offline-notice{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;padding:12px clamp(16px,5vw,72px);background:#fff8e8;color:#63420e;border-block:1px solid #edca7d;font-size:.93rem}
+.offline-notice[hidden]{display:none!important}
+.offline-notice strong{font-weight:800}
+.offline-notice span{flex:1;min-width:min(100%,260px)}
+#requestForm :disabled,.service-btn:disabled{opacity:.65;cursor:not-allowed}
