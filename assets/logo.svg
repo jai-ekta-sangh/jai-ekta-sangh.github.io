@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1a8"/><stop offset=".45" stop-color="#e9ad24"/><stop offset="1" stop-color="#9d6500"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#123f9d"/><stop offset="1" stop-color="#061d5b"/></linearGradient>
+ <clipPath id="india"><path d="M350 190 L425 165 475 183 510 215 570 220 605 252 660 257 690 292 735 304 750 338 727 366 744 392 718 414 700 456 670 472 654 512 622 538 600 583 579 620 557 681 531 733 506 778 484 822 462 790 444 742 426 700 407 658 381 625 357 586 336 547 314 520 286 490 266 457 232 440 218 410 240 380 262 366 266 332 298 310 300 276 327 251 330 220 Z"/></clipPath>
+ <path id="arc" d="M 150,500 A 350,350 0 0,1 850,500"/>
+</defs>
+<circle cx="500" cy="500" r="480" fill="url(#blue)" stroke="url(#gold)" stroke-width="18"/>
+<circle cx="500" cy="500" r="445" fill="none" stroke="#fff" stroke-width="5" opacity=".9"/>
+<text fill="#fff" font-family="Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="5"><textPath href="#arc" startOffset="50%" text-anchor="middle">JAI EKTA SANGH</textPath></text>
+<circle cx="500" cy="515" r="330" fill="#f7fbff" stroke="url(#gold)" stroke-width="12"/>
+<g clip-path="url(#india)">
+ <rect x="190" y="155" width="620" height="225" fill="#f28c28"/>
+ <rect x="190" y="380" width="620" height="225" fill="#fff"/>
+ <rect x="190" y="605" width="620" height="260" fill="#159447"/>
+</g>
+<path d="M350 190 L425 165 475 183 510 215 570 220 605 252 660 257 690 292 735 304 750 338 727 366 744 392 718 414 700 456 670 472 654 512 622 538 600 583 579 620 557 681 531 733 506 778 484 822 462 790 444 742 426 700 407 658 381 625 357 586 336 547 314 520 286 490 266 457 232 440 218 410 240 380 262 366 266 332 298 310 300 276 327 251 330 220 Z" fill="none" stroke="#082b78" stroke-width="11" stroke-linejoin="round"/>
+<!-- Ashoka Chakra in the white portion -->
+<g transform="translate(500 430)" fill="none" stroke="#123f8a" stroke-width="8">
+ <circle r="82"/><circle r="12" fill="#123f8a" stroke="none"/>
+ <g stroke-width="6"><path d="M0 0 V-78" transform="rotate(0)"/><path d="M0 0 V-78" transform="rotate(15)"/><path d="M0 0 V-78" transform="rotate(30)"/><path d="M0 0 V-78" transform="rotate(45)"/><path d="M0 0 V-78" transform="rotate(60)"/><path d="M0 0 V-78" transform="rotate(75)"/><path d="M0 0 V-78" transform="rotate(90)"/><path d="M0 0 V-78" transform="rotate(105)"/><path d="M0 0 V-78" transform="rotate(120)"/><path d="M0 0 V-78" transform="rotate(135)"/><path d="M0 0 V-78" transform="rotate(150)"/><path d="M0 0 V-78" transform="rotate(165)"/><path d="M0 0 V-78" transform="rotate(180)"/><path d="M0 0 V-78" transform="rotate(195)"/><path d="M0 0 V-78" transform="rotate(210)"/><path d="M0 0 V-78" transform="rotate(225)"/><path d="M0 0 V-78" transform="rotate(240)"/><path d="M0 0 V-78" transform="rotate(255)"/><path d="M0 0 V-78" transform="rotate(270)"/><path d="M0 0 V-78" transform="rotate(285)"/><path d="M0 0 V-78" transform="rotate(300)"/><path d="M0 0 V-78" transform="rotate(315)"/><path d="M0 0 V-78" transform="rotate(330)"/><path d="M0 0 V-78" transform="rotate(345)"/></g>
+</g>
+<text x="500" y="555" text-anchor="middle" fill="#082b78" font-family="Noto Sans Devanagari, Mangal, sans-serif" font-size="44" font-weight="800">सत्यमेव जयते</text>
+<g fill="url(#gold)" stroke="#fff2b8" stroke-width="3"><path d="M135 485 l15 36 39 2 -30 24 10 37 -34 -21 -33 21 9 -37 -29 -24 39 -2z"/><path d="M865 485 l15 36 39 2 -30 24 10 37 -34 -21 -33 21 9 -37 -29 -24 39 -2z"/></g>
+<path d="M200 740 Q130 640 180 565 M800 740 Q870 640 820 565" fill="none" stroke="#35a85a" stroke-width="20" stroke-linecap="round"/>
+<g fill="#35a85a"><ellipse cx="176" cy="650" rx="18" ry="42" transform="rotate(-38 176 650)"/><ellipse cx="194" cy="600" rx="18" ry="42" transform="rotate(25 194 600)"/><ellipse cx="824" cy="650" rx="18" ry="42" transform="rotate(38 824 650)"/><ellipse cx="806" cy="600" rx="18" ry="42" transform="rotate(-25 806 600)"/></g>
+<path d="M260 760 Q500 900 740 760" fill="none" stroke="url(#gold)" stroke-width="10"/>
+</svg>
