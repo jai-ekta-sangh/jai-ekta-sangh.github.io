@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#082b78">
+<meta name="description" content="JAI EKTA SANGH वेबसाइट ऐप — Android, iPhone और Windows के लिए इंस्टॉलेशन निर्देश।">
+<title>JAI EKTA SANGH</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css?v=3">
+<style>
+body{background:var(--paper)}
+.install-header{background:var(--navy);color:white;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:13px clamp(16px,5vw,72px)}
+.install-header>a:last-child{color:white;font-weight:700;text-underline-offset:4px}
+.install-shell{max-width:1200px;margin:auto;padding:clamp(28px,5vw,60px) 18px 45px}
+.install-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;margin-bottom:26px}
+.install-intro h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.14;margin:4px 0 14px;color:var(--navy)}
+.install-intro p{margin:0 0 12px;max-width:48rem}
+.install-logo{width:clamp(72px,12vw,126px);height:auto;aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 10px 30px #082b7812}
+.install-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.device-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,2.4vw,26px);display:flex;flex-direction:column;min-width:0;box-shadow:0 8px 20px #082b7807}
+.device-card h2{color:var(--navy);font-size:1.56rem;margin:0;line-height:1.3}
+.device-card .browser-label{color:var(--muted);margin:6px 0 14px}
+.device-card ol{margin:8px 0 18px;padding-left:23px}
+.device-card li{padding:0 0 10px}
+.device-card li::marker{color:var(--navy);font-weight:700}
+.device-card .source{margin-top:auto;font-size:.9rem;overflow-wrap:anywhere;color:var(--navy);text-underline-offset:3px}
+.install-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.help-panel{background:white;border:1px solid var(--line);padding:22px;border-radius:12px;margin-top:22px}
+.help-panel h2{font-size:1.32rem;color:var(--navy);margin:0 0 8px}
+.help-panel p{margin:0 0 10px}
+.help-panel a{color:var(--navy);overflow-wrap:anywhere}
+footer{flex-wrap:wrap}
+footer a{color:white}
+@media(max-width:870px){.install-grid{grid-template-columns:1fr}.device-card{padding:22px}}
+@media(max-width:480px){.install-intro{gap:10px;align-items:start}.install-logo{width:64px;border-radius:14px}.install-intro h1{font-size:2.17rem}.install-actions>.btn{width:100%}.device-card{padding:18px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
+<header class="install-header">
+<a class="brand" href="./"><img src="logo.png" alt=""><strong>JAI EKTA SANGH</strong></a>
+<a href="./">मुख्य वेबसाइट</a>
+</header>
+<main id="main" class="install-shell">
+<div class="install-intro">
+<div><p class="eyebrow">एकता • सेवा • शिक्षा</p><h1>Install App</h1>
+<p>JAI EKTA SANGH की वेबसाइट अपने मोबाइल या कंप्यूटर पर ऐप की तरह इस्तेमाल करें। नीचे अपने डिवाइस के अनुसार निर्देश चुनें।</p>
+<p class="muted">वेबसाइट ऐप (PWA) का इंस्टॉलेशन मुफ्त है। यह कोई अलग APK, EXE या App Store ऐप नहीं है।</p>
+<a class="btn primary" href="./">आधिकारिक वेबसाइट खोलें</a>
+</div><img class="install-logo" src="icon-192.png" alt="JAI EKTA SANGH ऐप का लोगो">
+</div>
+<div class="install-grid" aria-label="इंस्टॉलेशन के निर्देश">
+<section class="device-card" id="android">
+<h2>Android</h2><p class="browser-label">Google Chrome</p>
+<ol>
+<li>Chrome में <a href="./">आधिकारिक वेबसाइट</a> खोलें।</li>
+<li>ऊपर दाईं ओर <strong>⋮</strong> मेनू दबाएँ।</li>
+<li><strong>Install and create shortcut</strong> / <strong>Install app</strong> विकल्प चुनें। कुछ संस्करणों में <strong>Add to Home screen</strong> दिख सकता है।</li>
+<li>इंस्टॉल की पुष्टि करें और होम स्क्रीन पर ऐप आइकन देखें।</li>
+</ol>
+<a class="source" href="https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DAndroid&amp;hl=en">Chrome के आधिकारिक निर्देश</a>
+</section>
+<section class="device-card" id="iphone">
+<h2>iPhone</h2><p class="browser-label">Apple Safari</p>
+<ol>
+<li>Safari में <a href="./">आधिकारिक वेबसाइट</a> खोलें।</li>
+<li>Safari के Share या पेज मेनू से साझा करने के विकल्प खोलें।</li>
+<li><strong>Add to Home Screen</strong> चुनें।</li>
+<li>यदि <strong>Open as Web App</strong> विकल्प दिखे तो उसे चालू करें। <strong>Add</strong> दबाएँ।</li>
+</ol>
+<a class="source" href="https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios">Apple के आधिकारिक निर्देश</a>
+</section>
+<section class="device-card" id="windows">
+<h2>Windows</h2><p class="browser-label">Google Chrome</p>
+<ol>
+<li>अपने लैपटॉप या कंप्यूटर के Chrome में <a href="./">वेबसाइट</a> खोलें।</li>
+<li>ऊपर दाईं ओर <strong>⋮</strong> मेनू दबाएँ।</li>
+<li><strong>Cast, save, and share</strong> में <strong>Install page as app</strong> चुनें। पता बार में इंस्टॉल आइकन दिखे तो वह भी उपयोग कर सकते हैं।</li>
+<li>इंस्टॉल की पुष्टि करें। Start Menu में ऐप खोलें।</li>
+</ol>
+<a class="source" href="https://support.google.com/chrome/answer/9658361?hl=en">Chrome के आधिकारिक निर्देश</a>
+</section>
+</div>
+<section class="help-panel">
+<h2>इंस्टॉल विकल्प नहीं मिल रहा?</h2>
+<p>ब्राउज़र के संस्करण के अनुसार विकल्प अलग हो सकते हैं। ऊपर बताए गए Chrome या Safari में वेबसाइट खोलें। यदि ऐप पहले से मौजूद है, तो उसे सामान्य ऐप आइकन से खोलें।</p>
+<p class="muted">ग्राहक Login, आवेदन जमा करने और आवेदन की नई स्थिति देखने के लिए इंटरनेट कनेक्शन आवश्यक है। ऑनलाइन खाता वयस्क संपर्क व्यक्ति या अभिभावक ही बनाएँ।</p>
+<div class="install-actions"><a class="btn primary" href="customer.html">ग्राहक सेवा पोर्टल</a><a class="btn outline" href="./#contact">संपर्क करें</a></div>
+</section>
+</main>
+<footer><img src="logo.png" alt=""><div><b>JAI EKTA SANGH</b><span>Registration No. 565 · 2009–2010</span></div><a href="privacy.html">गोपनीयता नीति</a></footer>
+</body>
+</html>
