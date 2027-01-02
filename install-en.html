@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#082b78">
+<meta name="description" content="JAI EKTA SANGH website app — installation instructions for Android, iPhone and Windows.">
+<title>JAI EKTA SANGH</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css?v=3">
+<style>
+body{background:var(--paper)}
+.install-header{background:var(--navy);color:white;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:13px clamp(16px,5vw,72px)}
+.install-header>a:last-child{color:white;font-weight:700;text-underline-offset:4px}
+.install-shell{max-width:1200px;margin:auto;padding:clamp(28px,5vw,60px) 18px 45px}
+.install-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;margin-bottom:26px}
+.install-intro h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.14;margin:4px 0 14px;color:var(--navy)}
+.install-intro p{margin:0 0 12px;max-width:48rem}
+.install-logo{width:clamp(72px,12vw,126px);height:auto;aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 10px 30px #082b7812}
+.install-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.device-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,2.4vw,26px);display:flex;flex-direction:column;min-width:0;box-shadow:0 8px 20px #082b7807}
+.device-card h2{color:var(--navy);font-size:1.56rem;margin:0;line-height:1.3}
+.device-card .browser-label{color:var(--muted);margin:6px 0 14px}
+.device-card ol{margin:8px 0 18px;padding-left:23px}
+.device-card li{padding:0 0 10px}
+.device-card li::marker{color:var(--navy);font-weight:700}
+.device-card .source{margin-top:auto;font-size:.9rem;overflow-wrap:anywhere;color:var(--navy);text-underline-offset:3px}
+.install-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.help-panel{background:white;border:1px solid var(--line);padding:22px;border-radius:12px;margin-top:22px}
+.help-panel h2{font-size:1.32rem;color:var(--navy);margin:0 0 8px}
+.help-panel p{margin:0 0 10px}
+.help-panel a:not(.btn){color:var(--navy);overflow-wrap:anywhere}
+.help-panel .btn.primary{color:#fff}
+footer{flex-wrap:wrap}
+footer a{color:white}
+@media(max-width:870px){.install-grid{grid-template-columns:1fr}.device-card{padding:22px}}
+@media(max-width:480px){.install-intro{gap:10px;align-items:start}.install-logo{width:64px;border-radius:14px}.install-intro h1{font-size:2.17rem}.install-actions>.btn{width:100%}.device-card{padding:18px}}
+</style>
+<link rel="canonical" href="https://jai-ekta-sangh.github.io/install-en.html"><link rel="alternate" hreflang="hi" href="https://jai-ekta-sangh.github.io/install.html"><link rel="alternate" hreflang="en" href="https://jai-ekta-sangh.github.io/install-en.html"><link rel="alternate" hreflang="x-default" href="https://jai-ekta-sangh.github.io/install.html"><style>
+header{flex-wrap:wrap}
+.language-switch{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;font-size:.92rem;font-weight:750;color:#fff!important;border:1px solid #fff9;padding:7px 12px;border-radius:8px;text-decoration:none}
+.language-switch:hover,.language-switch:focus-visible{color:#082b78!important;background:#fff;outline:2px solid #ffd36c;outline-offset:2px}
+.site-header .language-switch{margin-left:auto}
+@media(min-width:881px) and (max-width:1160px){.site-header nav{width:100%;justify-content:center;flex-wrap:wrap}.site-header .language-switch{margin-left:0}}
+@media(max-width:380px){.site-header .language-switch{margin-left:0;padding:5px 8px}.site-header{gap:8px}.site-header .brand{gap:6px}.site-header .brand img{width:38px;height:38px}.site-header .brand strong{font-size:.82rem}}
+</style></head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="install-header">
+<a class="brand" href="index-en.html"><img src="logo.png" alt=""><strong>JAI EKTA SANGH</strong></a>
+<a href="install.html" class="language-switch" lang="hi" hreflang="hi" aria-label="हिंदी में पढ़ें">हिंदी</a><a href="index-en.html">Main website</a>
+</header>
+<main id="main" class="install-shell">
+<div class="install-intro">
+<div><p class="eyebrow">Unity • Service • Education</p><h1>Install App</h1>
+<p>Use the JAI EKTA SANGH website like an app on your phone or computer. Choose the instructions for your device below.</p>
+<p class="muted">Installing the website app (PWA) is free. It is not a separate APK, EXE or App Store app.</p>
+<a class="btn primary" href="index-en.html">Open official website</a>
+</div><img class="install-logo" src="icon-192.png" alt="JAI EKTA SANGH app logo">
+</div>
+<div class="install-grid" aria-label="Installation instructions">
+<section class="device-card" id="android">
+<h2>Android</h2><p class="browser-label">Google Chrome</p>
+<ol>
+<li>Open the <a href="index-en.html">official website</a> in Chrome.</li>
+<li>In the top right, open the <strong>⋮</strong> menu.</li>
+<li>Choose <strong>Install and create shortcut</strong> / <strong>Install app</strong>. Some versions may show <strong>Add to Home screen</strong> instead.</li>
+<li>Confirm installation and look for the app icon on your home screen.</li>
+</ol>
+<a class="source" href="https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DAndroid&amp;hl=en">Official Chrome instructions</a>
+</section>
+<section class="device-card" id="iphone">
+<h2>iPhone</h2><p class="browser-label">Apple Safari</p>
+<ol>
+<li>Open the <a href="index-en.html">official website</a> in Safari.</li>
+<li>Open the sharing options from Safari's Share or page menu.</li>
+<li>Select <strong>Add to Home Screen</strong>.</li>
+<li>If <strong>Open as Web App</strong> is available, turn it on. Tap <strong>Add</strong>.</li>
+</ol>
+<a class="source" href="https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/27/ios/27">Official Apple instructions</a>
+</section>
+<section class="device-card" id="windows">
+<h2>Windows</h2><p class="browser-label">Google Chrome</p>
+<ol>
+<li>On your laptop or computer, open the <a href="index-en.html">website</a> in Chrome.</li>
+<li>In the top right, open the <strong>⋮</strong> menu.</li>
+<li>Under <strong>Cast, save, and share</strong>, choose <strong>Install page as app</strong>. You can also use the install icon in the address bar if it appears.</li>
+<li>Confirm installation. Open the app from the Start Menu.</li>
+</ol>
+<a class="source" href="https://support.google.com/chrome/answer/9658361?hl=en">Official Chrome instructions</a>
+</section>
+</div>
+<section class="help-panel">
+<h2>Cannot find the install option?</h2>
+<p>Options vary by browser version. Open the website in Chrome or Safari as described above. If the app is already installed, open it using its usual app icon.</p>
+<p class="muted">An internet connection is required for customer login, application submission and checking the latest status. Only adult contacts or guardians should create online accounts.</p>
+<div class="install-actions"><a class="btn primary" href="customer-en.html">Customer service portal</a><a class="btn outline" href="index-en.html#contact">Contact us</a></div>
+</section>
+</main>
+<footer><img src="logo.png" alt=""><div><b>JAI EKTA SANGH</b><span>Registration No. 565 · 2009–2010</span></div><a href="privacy-en.html">Privacy policy</a></footer>
+</body>
+</html>

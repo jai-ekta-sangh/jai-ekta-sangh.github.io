@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#082b78">
+<meta name="description" content="JAI EKTA SANGH customer and service application portal">
+<title>JAI EKTA SANGH</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="portal.css?v=2">
+<style>
+header{flex-wrap:wrap}
+.language-switch{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;font-size:.92rem;font-weight:750;color:#fff!important;border:1px solid #fff9;padding:7px 12px;border-radius:8px;text-decoration:none}
+.language-switch:hover,.language-switch:focus-visible{color:#082b78!important;background:#fff;outline:2px solid #ffd36c;outline-offset:2px}
+.site-header .language-switch{margin-left:auto}
+@media(min-width:881px) and (max-width:1160px){.site-header nav{width:100%;justify-content:center;flex-wrap:wrap}.site-header .language-switch{margin-left:0}}
+@media(max-width:380px){.site-header .language-switch{margin-left:0;padding:5px 8px}.site-header{gap:8px}.site-header .brand{gap:6px}.site-header .brand img{width:38px;height:38px}.site-header .brand strong{font-size:.82rem}}
+</style></head>
+<body>
+<a class="skip" href="#portal">Skip to main content</a>
+<header class="portal-header">
+  <a class="brand" href="index-en.html" aria-label="JAI EKTA SANGH website"><img src="logo.png" alt="Organisation logo"><strong>JAI EKTA SANGH</strong></a>
+  <a href="customer.html" class="language-switch" lang="hi" hreflang="hi" aria-label="हिंदी में पढ़ें">हिंदी</a><a class="home-link" href="index-en.html">Main website</a>
+</header>
+<main class="portal-shell" id="portal">
+  <div class="portal-intro"><p class="portal-eyebrow">Public contact and support</p><h1>Customer service portal</h1><p>Email Registration · Login · Customer ID · Application status</p></div>
+  <div id="setupNotice" class="notice" role="status">Checking portal availability… Login will not work if the file is opened directly.</div>
+  <div id="globalNotice" class="notice" role="status" hidden></div>
+  <section id="authView" class="auth-layout">
+    <div class="panel auth-panel">
+      <div class="tabs" role="group" aria-label="Account options">
+        <button type="button" data-auth-tab="login" class="tab active" aria-pressed="true">Login</button>
+        <button type="button" data-auth-tab="signup" class="tab" aria-pressed="false">Registration</button>
+        <button type="button" data-auth-tab="reset" class="tab" aria-pressed="false">Forgot password?</button>
+      </div>
+      <form id="loginForm" class="auth-form">
+        <h2>Log in by email</h2><p class="muted">Sign in with your verified email and password.</p>
+        <fieldset data-connection disabled>
+          <label for="loginEmail">Email ID</label><input id="loginEmail" name="email" type="email" required maxlength="254" autocomplete="username" placeholder="name@example.com">
+          <label for="loginPassword">Password</label><input id="loginPassword" name="password" type="password" required maxlength="128" autocomplete="current-password">
+          <button class="btn primary wide" type="submit">Login</button>
+        </fieldset>
+      </form>
+      <form id="signupForm" class="auth-form" hidden>
+        <h2>Customer Registration</h2><p class="muted">Adult customers or guardians should create accounts using their own email. Email verification is required.</p>
+        <fieldset data-connection disabled>
+          <label for="signupEmail">Email ID</label><input id="signupEmail" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="name@example.com">
+          <label for="signupPassword">Create password (at least 12 characters)</label><input id="signupPassword" name="password" type="password" minlength="12" maxlength="128" autocomplete="new-password" required>
+          <label for="signupConfirm">Confirm password</label><input id="signupConfirm" name="confirm" type="password" minlength="12" maxlength="128" autocomplete="new-password" required>
+          <label class="check"><input type="checkbox" name="consent" required> I am an adult contact person or applying as a guardian.</label>
+          <p class="privacy-copy">Email, account identifier and application details are saved. Do not provide Aadhaar, bank details, health records or children's private information. <a href="privacy-en.html">Read the privacy policy</a>.</p>
+          <button class="btn primary wide" type="submit">Create account</button>
+        </fieldset>
+      </form>
+      <form id="resetForm" class="auth-form" hidden>
+        <h2>Reset password</h2><p class="muted">Receive a link by email to change your password.</p>
+        <fieldset data-connection disabled>
+          <label for="resetEmail">Email ID</label><input id="resetEmail" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="name@example.com">
+          <button class="btn primary wide" type="submit">Send reset link</button>
+        </fieldset>
+      </form>
+    </div>
+    <aside class="panel info-panel"><h2>Your account features</h2><div class="feature"><span class="feature-icon">✓</span><div><b>Email Verification</b><p>Access your account after email verification.</p></div></div><div class="feature"><span class="feature-icon">ID</span><div><b>Unique Customer ID</b><p>View your account identifier and applications.</p></div></div><div class="feature"><span class="feature-icon">↻</span><div><b>Application status</b><p>Get information about services, membership and suggestions.</p></div></div><hr><p class="muted">Guardians should contact the organisation for information about children's services.</p><a class="btn outline" href="index-en.html#contact">Contact the organisation</a><p><a href="faq-en.html">Customer Help / FAQ</a></p></aside>
+  </section>
+  <section id="verifyView" class="panel verify-panel" hidden>
+    <h2>Verify your email</h2>
+    <p>Open the verification link in your email. Customer ID and applications are available only after verification.</p>
+    <p id="verificationEmail" class="muted"></p>
+    <div class="button-row"><button class="btn primary" id="verifiedButton" type="button">I have verified my email</button><button class="btn outline" id="resendButton" type="button">Resend email</button><button class="btn outline" id="verifyLogout" type="button">Logout</button></div>
+  </section>
+  <section id="dashboardView" hidden>
+    <div class="panel account-row">
+      <div><p class="muted account-label">Verified email</p><h2 id="accountEmail"></h2><p class="muted account-label">Customer ID</p><p class="customer-id" id="customerId"></p><button class="small-link" type="button" id="copyId">Copy ID</button></div>
+      <button class="btn outline" type="button" id="logoutButton">Logout</button>
+    </div>
+    <div class="portal-grid">
+      <section class="panel">
+        <h2>New application</h2>
+        <form id="applicationForm">
+          <label for="requestType">Request type</label>
+          <select name="type" id="requestType" required><option value="">Choose type</option><option value="सेवा आवेदन">Service application</option><option value="सदस्यता">Membership</option><option value="शिकायत / सुझाव">Complaint / suggestion</option></select>
+          <label for="requestSubject">Subject</label>
+          <select name="subject" id="requestSubject" required><option value="">Choose a topic</option><option value="शिक्षा">Education</option><option value="जरूरतमंद सहायता">Support for people in need</option><option value="समाज सेवा">Social service</option><option value="महिला सशक्तिकरण">Women's empowerment</option><option value="स्वास्थ्य">Health</option><option value="रोजगार एवं कौशल">Employment and skills</option><option value="दिव्यांग सहायता">Disability support</option><option value="पर्यावरण">Environment</option><option value="सदस्यता">Membership</option><option value="शिकायत एवं सुझाव">Complaints and suggestions</option><option value="अन्य जानकारी">Other information</option></select>
+          <label for="requestDetails">Brief general description (optional)</label>
+          <textarea name="details" id="requestDetails" maxlength="500" rows="4" placeholder="What service information do you need?"></textarea>
+          <p class="privacy-copy">Do not enter a child's identity details, health records, photos, Aadhaar or financial information. <a href="privacy-en.html">Privacy policy</a>.</p>
+          <button type="submit" class="btn primary">Submit application</button>
+        </form>
+      </section>
+      <section class="panel">
+        <div class="section-row"><h2>My applications</h2><button class="small-link" id="refreshApplications" type="button">Refresh</button></div>
+        <p class="muted">Up to the 100 most recent applications. Approval is not guaranteed.</p>
+        <div id="applicationList" class="application-list" aria-live="polite"></div>
+      </section>
+    </div>
+    <section id="adminView" class="panel admin-panel" hidden>
+      <div class="section-row"><div><p class="portal-eyebrow">Authorised staff</p><h2>Admin Panel</h2></div><button class="btn outline" id="refreshAdmin" type="button">Refresh</button></div>
+      <p class="muted">View the 100 most recent applications and update the status shown to applicants. For authorised accounts only.</p>
+      <div id="adminList" class="application-list" aria-live="polite"></div>
+    </section>
+  </section>
+</main>
+<footer style="flex-wrap:wrap"><img src="logo.png" alt=""><div><b>JAI EKTA SANGH</b><span>Registration No. 565 · 2009–2010</span></div><a href="faq-en.html" style="color:#fff;overflow-wrap:anywhere">Help / FAQ</a><a href="privacy-en.html" style="color:#fff;overflow-wrap:anywhere">Privacy policy</a><a class="home-link footer-link" href="index-en.html#contact">Contact</a></footer>
+<noscript><p class="notice">Enable JavaScript to use the portal.</p></noscript>
+<script type="module" src="portal-en.js?v=1"></script>
+</body>
+</html>
