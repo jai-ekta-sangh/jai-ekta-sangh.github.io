@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#082b78">
+<meta name="description" content="JAI EKTA SANGH ग्राहक एवं सेवा आवेदन पोर्टल">
+<title>JAI EKTA SANGH</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="portal.css?v=2">
+</head>
+<body>
+<a class="skip" href="#portal">मुख्य सामग्री पर जाएँ</a>
+<header class="portal-header">
+  <a class="brand" href="./" aria-label="JAI EKTA SANGH website"><img src="logo.png" alt="संस्था का लोगो"><strong>JAI EKTA SANGH</strong></a>
+  <a class="home-link" href="./">मुख्य वेबसाइट</a>
+</header>
+<main class="portal-shell" id="portal">
+  <div class="portal-intro"><p class="portal-eyebrow">जनसंपर्क एवं सहायता</p><h1>ग्राहक सेवा पोर्टल</h1><p>Email Registration · Login · Customer ID · आवेदन स्थिति</p></div>
+  <div class="notice" role="note">परीक्षण पोर्टल — केवल संस्था के अधिकृत वयस्क कर्मचारी परीक्षण खाते और काल्पनिक आवेदन से जाँच करें। वास्तविक ग्राहक की निजी जानकारी न भरें।</div>
+  <div id="setupNotice" class="notice" role="status">पोर्टल की उपलब्धता जाँची जा रही है… सीधे फाइल खोलने पर Login सक्रिय नहीं होगा।</div>
+  <div id="globalNotice" class="notice" role="status" hidden></div>
+  <section id="authView" class="auth-layout">
+    <div class="panel auth-panel">
+      <div class="tabs" role="group" aria-label="खाता विकल्प">
+        <button type="button" data-auth-tab="login" class="tab active" aria-pressed="true">Login</button>
+        <button type="button" data-auth-tab="signup" class="tab" aria-pressed="false">Registration</button>
+        <button type="button" data-auth-tab="reset" class="tab" aria-pressed="false">पासवर्ड भूल गए?</button>
+      </div>
+      <form id="loginForm" class="auth-form">
+        <h2>ईमेल से Login</h2><p class="muted">अपने सत्यापित ईमेल और पासवर्ड से प्रवेश करें।</p>
+        <fieldset data-connection disabled>
+          <label for="loginEmail">Email ID</label><input id="loginEmail" name="email" type="email" required maxlength="254" autocomplete="username" placeholder="name@example.com">
+          <label for="loginPassword">पासवर्ड</label><input id="loginPassword" name="password" type="password" required maxlength="128" autocomplete="current-password">
+          <button class="btn primary wide" type="submit">Login</button>
+        </fieldset>
+      </form>
+      <form id="signupForm" class="auth-form" hidden>
+        <h2>Customer Registration</h2><p class="muted">वयस्क ग्राहक या अभिभावक अपने ईमेल से खाता बनाएँ। ईमेल सत्यापन अनिवार्य है।</p>
+        <fieldset data-connection disabled>
+          <label for="signupEmail">Email ID</label><input id="signupEmail" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="name@example.com">
+          <label for="signupPassword">पासवर्ड बनाएँ (कम से कम 12 अक्षर)</label><input id="signupPassword" name="password" type="password" minlength="12" maxlength="128" autocomplete="new-password" required>
+          <label for="signupConfirm">पासवर्ड दोबारा लिखें</label><input id="signupConfirm" name="confirm" type="password" minlength="12" maxlength="128" autocomplete="new-password" required>
+          <label class="check"><input type="checkbox" name="consent" required> मैं वयस्क संपर्क व्यक्ति हूँ या अभिभावक के रूप में आवेदन कर रहा/रही हूँ।</label>
+          <p class="privacy-copy">सिर्फ ईमेल खाता और आवेदन का सामान्य विवरण उपयोग होगा। आधार, बैंक विवरण, स्वास्थ्य रिकॉर्ड और बच्चों की निजी जानकारी न दें।</p>
+          <button class="btn primary wide" type="submit">खाता बनाएँ</button>
+        </fieldset>
+      </form>
+      <form id="resetForm" class="auth-form" hidden>
+        <h2>पासवर्ड रीसेट</h2><p class="muted">अपने ईमेल पर पासवर्ड बदलने का लिंक प्राप्त करें।</p>
+        <fieldset data-connection disabled>
+          <label for="resetEmail">Email ID</label><input id="resetEmail" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="name@example.com">
+          <button class="btn primary wide" type="submit">रीसेट लिंक भेजें</button>
+        </fieldset>
+      </form>
+    </div>
+    <aside class="panel info-panel"><h2>आपके खाते की सुविधाएँ</h2><div class="feature"><span class="feature-icon">✓</span><div><b>Email Verification</b><p>ईमेल का सत्यापन के बाद खाता खोलें।</p></div></div><div class="feature"><span class="feature-icon">ID</span><div><b>Unique Customer ID</b><p>अपने खाते की पहचान और आवेदन देखें।</p></div></div><div class="feature"><span class="feature-icon">↻</span><div><b>आवेदन की स्थिति</b><p>सेवा, सदस्यता और सुझाव की जानकारी प्राप्त करें।</p></div></div><hr><p class="muted">बच्चों की सेवा संबंधी जानकारी के लिए अभिभावक संस्था से संपर्क करें।</p><a class="btn outline" href="./#contact">संस्था से संपर्क</a></aside>
+  </section>
+  <section id="verifyView" class="panel verify-panel" hidden>
+    <h2>ईमेल का सत्यापन करें</h2>
+    <p>अपने ईमेल में सत्यापन लिंक खोलें। सत्यापन के बाद ही Customer ID और आवेदन की सुविधा मिलेगी।</p>
+    <p id="verificationEmail" class="muted"></p>
+    <div class="button-row"><button class="btn primary" id="verifiedButton" type="button">मैंने सत्यापन किया</button><button class="btn outline" id="resendButton" type="button">ईमेल दोबारा भेजें</button><button class="btn outline" id="verifyLogout" type="button">Logout</button></div>
+  </section>
+  <section id="dashboardView" hidden>
+    <div class="panel account-row">
+      <div><p class="muted account-label">सत्यापित ईमेल</p><h2 id="accountEmail"></h2><p class="muted account-label">Customer ID</p><p class="customer-id" id="customerId"></p><button class="small-link" type="button" id="copyId">ID कॉपी करें</button></div>
+      <button class="btn outline" type="button" id="logoutButton">Logout</button>
+    </div>
+    <div class="portal-grid">
+      <section class="panel">
+        <h2>नया आवेदन</h2>
+        <form id="applicationForm">
+          <label for="requestType">आवेदन का प्रकार</label>
+          <select name="type" id="requestType" required><option value="">प्रकार चुनें</option><option>सेवा आवेदन</option><option>सदस्यता</option><option>शिकायत / सुझाव</option></select>
+          <label for="requestSubject">विषय</label>
+          <select name="subject" id="requestSubject" required><option value="">विषय चुनें</option><option>शिक्षा</option><option>जरूरतमंद सहायता</option><option>समाज सेवा</option><option>महिला सशक्तिकरण</option><option>स्वास्थ्य</option><option>रोजगार एवं कौशल</option><option>दिव्यांग सहायता</option><option>पर्यावरण</option><option>सदस्यता</option><option>शिकायत एवं सुझाव</option><option>अन्य जानकारी</option></select>
+          <label for="requestDetails">संक्षिप्त सामान्य विवरण (वैकल्पिक)</label>
+          <textarea name="details" id="requestDetails" maxlength="500" rows="4" placeholder="किस सेवा से जुड़ी जानकारी चाहिए?"></textarea>
+          <p class="privacy-copy">किसी बच्चे की पहचान, स्वास्थ्य रिकॉर्ड, फोटो, आधार या वित्तीय जानकारी दर्ज न करें।</p>
+          <button type="submit" class="btn primary">आवेदन जमा करें</button>
+        </form>
+      </section>
+      <section class="panel">
+        <div class="section-row"><h2>मेरे आवेदन</h2><button class="small-link" id="refreshApplications" type="button">Refresh</button></div>
+        <p class="muted">अधिकतम 100 नवीनतम आवेदन। स्वीकृति की गारंटी नहीं।</p>
+        <div id="applicationList" class="application-list" aria-live="polite"></div>
+      </section>
+    </div>
+    <section id="adminView" class="panel admin-panel" hidden>
+      <div class="section-row"><div><p class="portal-eyebrow">अधिकृत कर्मचारी</p><h2>Admin Panel</h2></div><button class="btn outline" id="refreshAdmin" type="button">Refresh</button></div>
+      <p class="muted">100 नवीनतम आवेदन देखें और आवेदक को दिखाई देने वाली स्थिति बदलें। सिर्फ अनुमति प्राप्त खातों के लिए।</p>
+      <div id="adminList" class="application-list" aria-live="polite"></div>
+    </section>
+  </section>
+</main>
+<footer><img src="logo.png" alt=""><div><b>JAI EKTA SANGH</b><span>Registration No. 565 · 2009–2010</span></div><a class="home-link footer-link" href="./#contact">संपर्क</a></footer>
+<noscript><p class="notice">पोर्टल उपयोग करने के लिए JavaScript चालू करें।</p></noscript>
+<script type="module" src="portal.js?v=2"></script>
+</body>
+</html>
