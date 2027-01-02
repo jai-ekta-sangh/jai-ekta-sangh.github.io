@@ -4,71 +4,114 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#082b78">
-  <meta name="description" content="JAI EKTA SANGH — शिक्षा, सामाजिक सेवा, स्वास्थ्य सहायता, महिला सशक्तिकरण और रोजगार सहायता।">
+  <meta name="description" content="JAI EKTA SANGH — एकता, सेवा और शिक्षा। संस्था के कार्य, पंजीकरण और जनसंपर्क।">
   <title>JAI EKTA SANGH</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon-192.png" type="image/png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
+  <a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="JAI EKTA SANGH home">
-      <img src="logo.png" alt="JAI EKTA SANGH logo">
-      <span><strong>JAI EKTA SANGH</strong></span>
+      <img src="logo.png" alt="संस्था का लोगो">
+      <strong>JAI EKTA SANGH</strong>
     </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="मेन्यू खोलें" aria-expanded="false">☰</button>
-    <nav id="mainNav">
-      <a href="#home">होम</a><a href="#about">हमारे बारे में</a><a href="#work">हमारे कार्य</a><a href="#join">साथ जुड़ें</a><a href="#contact">संपर्क</a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="मेन्यू खोलें" aria-controls="mainNav" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="मुख्य मेन्यू">
+      <a href="#home">होम</a><a href="#about">परिचय</a><a href="#work">हमारे कार्य</a><a href="#registration">प्रमाणपत्र</a><a href="#customer">ग्राहक सेवा</a><a href="#contact">संपर्क</a>
     </nav>
   </header>
-
-  <main>
+  <main id="main">
     <section class="hero" id="home">
       <div class="hero-copy">
         <p class="eyebrow">एकता • सेवा • शिक्षा</p>
         <h1>साथ मिलकर बनाएँ <span>बेहतर कल</span></h1>
-        <p class="lead">JAI EKTA SANGH शिक्षा, सामाजिक सेवा और जरूरतमंद लोगों के सहयोग के लिए समर्पित संस्था है।</p>
-        <div class="actions"><a class="btn primary" href="#work">हमारे कार्य देखें</a><a class="btn outline" href="#contact">संपर्क करें</a></div>
+        <p class="lead">शिक्षा, सामाजिक सेवा और जरूरतमंद लोगों के सहयोग के लिए समर्पित संस्था।</p>
+        <div class="reg-line"><span class="reg-check" aria-hidden="true">✓</span><div><strong>पंजीकरण संख्या / Registration No. 565</strong><br><span>2009–2010 · Jharkhand</span></div></div>
+        <div class="actions"><a class="btn primary" href="#customer">सेवा के लिए आवेदन</a><a class="btn outline" href="#registration">पंजीकरण प्रमाणपत्र</a></div>
       </div>
-      <div class="hero-mark"><img src="logo.png" alt="तिरंगे भारत और अशोक चक्र वाला JAI EKTA SANGH लोगो"></div>
+      <div class="hero-mark"><img src="logo.png" alt="JAI EKTA SANGH का तिरंगे भारत वाला लोगो"></div>
     </section>
-
     <section class="section intro" id="about">
-      <p class="eyebrow">हमारी पहचान</p>
-      <h2>JAI EKTA SANGH के बारे में</h2>
-      <p>हमारा उद्देश्य जरूरतमंद परिवारों और समुदायों तक शिक्षा, सहयोग और सामाजिक जागरूकता से जुड़ी सहायता पहुँचाना है। हम समानता, एकता और मानवीय सेवा के मूल्यों के साथ काम करने का संकल्प रखते हैं।</p>
-      <div class="values"><div><b>एकता</b><span>मिलजुलकर समुदाय को मजबूत करना</span></div><div><b>शिक्षा</b><span>बच्चों और युवाओं के सीखने को प्रोत्साहन</span></div><div><b>सेवा</b><span>जरूरतमंद लोगों का सहयोग</span></div></div>
+      <div class="section-heading"><div><h2>हमारे बारे में</h2><p>हम समानता, एकता और मानवीय सेवा के मूल्यों के साथ जरूरतमंद परिवारों और समुदायों तक शिक्षा, सहयोग और सामाजिक जागरूकता पहुँचाने का संकल्प रखते हैं।</p></div></div>
+      <div class="values"><div><b>एकता</b><span>मिलजुलकर समुदाय को मजबूत बनाना</span></div><div><b>शिक्षा</b><span>बच्चों और युवाओं के सीखने को प्रोत्साहन</span></div><div><b>सेवा</b><span>जरूरतमंद लोगों का सहयोग</span></div></div>
     </section>
-
     <section class="section work" id="work">
-      <p class="eyebrow">हमारी गतिविधियाँ</p><h2>हम किन क्षेत्रों में काम करते हैं</h2>
+      <div class="section-heading"><div><h2>हमारे कार्यक्षेत्र</h2><p>चित्रों के साथ सेवा के प्रमुख विषय।</p></div></div>
       <div class="cards">
-        <article class="card"><div class="card-icon">📚</div><h3>गरीब बच्चों की शिक्षा</h3><p>बच्चों की शिक्षा और सीखने के अवसरों को बढ़ावा देना।</p></article>
-        <article class="card"><div class="card-icon">🤝</div><h3>गरीबों की सहायता</h3><p>जरूरतमंद लोगों और परिवारों तक सहयोग पहुँचाना।</p></article>
-        <article class="card"><div class="card-icon">🌱</div><h3>सामाजिक सेवा</h3><p>समुदाय के हित में जागरूकता और सेवा गतिविधियाँ।</p></article>
-        <article class="card"><div class="card-icon">👩‍👧</div><h3>महिला सशक्तिकरण</h3><p>महिलाओं की भागीदारी और आत्मनिर्भरता को प्रोत्साहन।</p></article>
-        <article class="card"><div class="card-icon">🩺</div><h3>स्वास्थ्य सेवा</h3><p>स्वास्थ्य जागरूकता और सहायता से जुड़ी पहल।</p></article>
-        <article class="card"><div class="card-icon">🧰</div><h3>रोजगार सहायता</h3><p>रोजगार और कौशल से जुड़ी जानकारी व मार्गदर्शन।</p></article>
+        <article class="card" data-topic="शिक्षा"><div class="figure figure-1" role="img" aria-label="पढ़ते बच्चे"><span>📚</span></div><div class="card-body"><h3>शिक्षा एवं बाल विकास</h3><p>बच्चों की शिक्षा और सीखने के अवसरों को प्रोत्साहन।</p><button class="text-button service-btn" type="button">इस सेवा की जानकारी</button></div></article>
+        <article class="card" data-topic="जरूरतमंद सहायता"><div class="figure figure-2" role="img" aria-label="समुदाय की सहायता"><span>🤝</span></div><div class="card-body"><h3>गरीब एवं जरूरतमंद सहायता</h3><p>जरूरतमंद परिवारों तक सहयोग पहुँचाने का प्रयास।</p><button class="text-button service-btn" type="button">इस सेवा की जानकारी</button></div></article>
+        <article class="card" data-topic="समाज सेवा"><div class="figure figure-3" role="img" aria-label="सामुदायिक स्वयंसेवा"><span>🧹</span></div><div class="card-body"><h3>सामाजिक सेवा</h3><p>समुदाय के हित में जागरूकता एवं सेवा गतिविधियाँ।</p><button class="text-button service-btn" type="button">इस सेवा की जानकारी</button></div></article>
+        <article class="card" data-topic="महिला सशक्तिकरण"><div class="figure figure-4" role="img" aria-label="महिला कौशल प्रशिक्षण"><span>🧵</span></div><div class="card-body"><h3>महिला सशक्तिकरण</h3><p>महिलाओं की भागीदारी और आत्मनिर्भरता को प्रोत्साहन।</p><button class="text-button service-btn" type="button">इस सेवा की जानकारी</button></div></article>
+        <article class="card" data-topic="स्वास्थ्य"><div class="figure figure-5" role="img" aria-label="स्वास्थ्य जागरूकता"><span>🩺</span></div><div class="card-body"><h3>स्वास्थ्य सेवा</h3><p>स्वास्थ्य जागरूकता और सहायता से जुड़ा मार्गदर्शन।</p><button class="text-button service-btn" type="button">इस सेवा की जानकारी</button></div></article>
+        <article class="card" data-topic="रोजगार एवं कौशल"><div class="figure figure-6" role="img" aria-label="रोजगार कौशल प्रशिक्षण"><span>🧰</span></div><div class="card-body"><h3>रोजगार एवं कौशल विकास</h3><p>रोजगार और कौशल से जुड़ी जानकारी एवं मार्गदर्शन।</p><button class="text-button service-btn" type="button">इस सेवा की जानकारी</button></div></article>
+        <article class="card" data-topic="दिव्यांग सहायता"><div class="figure figure-7" role="img" aria-label="दिव्यांग समावेशन"><span>♿</span></div><div class="card-body"><h3>दिव्यांग कल्याण</h3><p>समावेशन, पहुँच और सहायता के अवसरों का प्रोत्साहन।</p><button class="text-button service-btn" type="button">इस सेवा की जानकारी</button></div></article>
+        <article class="card" data-topic="पर्यावरण"><div class="figure figure-8" role="img" aria-label="वृक्षारोपण"><span>🌱</span></div><div class="card-body"><h3>पर्यावरण संरक्षण</h3><p>स्वच्छता, हरियाली और पर्यावरण जागरूकता।</p><button class="text-button service-btn" type="button">इस सेवा की जानकारी</button></div></article>
+      </div>
+      <p class="image-note">चित्र सांकेतिक हैं; संस्था की वास्तविक गतिविधियों के प्रमाण नहीं हैं। सेवा की उपलब्धता संस्था से पुष्टि करें।</p>
+    </section>
+    <section class="section reg-section" id="registration">
+      <div class="section-heading"><div><h2>पंजीकरण प्रमाणपत्र</h2><p>Registration Certificate</p></div></div>
+      <div class="reg-grid">
+        <div class="certificate"><a href="assets/registration-certificate.pdf" target="_blank" rel="noopener"><img src="assets/registration-preview.png" alt="संस्था का पंजीकरण प्रमाणपत्र, पंजीकरण संख्या 565" loading="lazy"></a><div class="actions"><a class="btn primary" href="assets/registration-certificate.pdf" target="_blank" rel="noopener">प्रमाणपत्र देखें</a><a class="btn outline" href="assets/registration-certificate.pdf" download="JAI_EKTA_SANGH_Registration_Certificate.pdf">PDF डाउनलोड</a></div></div>
+        <div class="reg-detail"><h3>प्रमाणपत्र में दर्ज जानकारी</h3><dl><div><dt>संस्था का नाम</dt><dd>JAI EKTA SANGH</dd></div><div><dt>Registration Number</dt><dd>565</dd></div><div><dt>Registration Year</dt><dd>2009–2010</dd></div><div><dt>Certificate Number</dt><dd>006123</dd></div><div><dt>Registration Act</dt><dd>Societies Registration Act, 1860 (Act 21)</dd></div><div><dt>Registration State</dt><dd>Jharkhand</dd></div></dl></div>
       </div>
     </section>
-
-    <section class="join-band" id="join">
-      <div><p class="eyebrow light">आप भी जुड़ें</p><h2>सेवा के इस प्रयास का हिस्सा बनें</h2><p>स्वयंसेवा, सहयोग या जानकारी के लिए संस्था से संपर्क करें।</p></div>
-      <a class="btn white" href="https://wa.me/919650632374?text=Namaste%2C%20mujhe%20JAI%20EKTA%20SANGH%20se%20judna%20hai." target="_blank" rel="noopener">WhatsApp पर संपर्क करें</a>
+    <section class="section customer" id="customer">
+      <div class="section-heading"><div><h2>ग्राहक एवं जनसंपर्क केंद्र</h2><p>Customer Services · आवेदन, सदस्यता, संपर्क और शिकायत</p></div></div>
+      <div class="portal-layout">
+        <div class="portal-panel">
+          <h3>सेवा / सदस्यता के लिए नया आवेदन</h3>
+          <p class="muted">विषय चुनें और संस्था को अनुरोध भेजें। अभी यह प्रारंभिक संपर्क है, अपने आप पंजीकरण या स्वीकृति नहीं।</p>
+          <form id="requestForm">
+            <fieldset><legend>आवेदन का प्रकार</legend><div class="choice-row"><label class="choice"><input type="radio" name="kind" value="सेवा आवेदन" checked> सेवा आवेदन</label><label class="choice"><input type="radio" name="kind" value="सदस्यता"> सदस्यता</label><label class="choice"><input type="radio" name="kind" value="शिकायत / सुझाव"> शिकायत / सुझाव</label></div></fieldset>
+            <label for="topic">सेवा का विषय *</label>
+            <select id="topic" name="topic" required>
+              <option value="">सेवा चुनें</option><option>शिक्षा</option><option>जरूरतमंद सहायता</option><option>समाज सेवा</option><option>महिला सशक्तिकरण</option><option>स्वास्थ्य</option><option>रोजगार एवं कौशल</option><option>दिव्यांग सहायता</option><option>पर्यावरण</option><option>सदस्यता</option><option>शिकायत एवं सुझाव</option><option>अन्य जानकारी</option>
+            </select>
+            <div class="personal-fields">
+              <div><label for="contactName">वयस्क संपर्क व्यक्ति का नाम (वैकल्पिक)</label><input id="contactName" name="contactName" maxlength="100" autocomplete="off" placeholder="नाम"></div>
+              <div><label for="contactMethod">वयस्क संपर्क नंबर या ईमेल (वैकल्पिक)</label><input id="contactMethod" name="contactMethod" maxlength="100" autocomplete="off" placeholder="मोबाइल या ईमेल"></div>
+            </div>
+            <label for="message">अनुरोध का संक्षिप्त विवरण (वैकल्पिक)</label>
+            <textarea name="message" id="message" rows="4" maxlength="500" placeholder="किस सेवा की जानकारी चाहिए? यहाँ लिखें।"></textarea>
+            <p class="privacy">जानकारी केवल आपके चुने हुए WhatsApp या ईमेल संदेश में जाएगी, वेबसाइट कोई रिकॉर्ड नहीं रखती। आधार, बैंक विवरण, पासवर्ड, मेडिकल रिपोर्ट या बच्चे का व्यक्तिगत विवरण न लिखें। बच्चों के लिए अभिभावक संपर्क करें।</p>
+            <div class="form-actions"><button type="submit" class="btn primary">अनुरोध तैयार करें</button><button type="reset" class="btn outline">साफ करें</button></div>
+          </form>
+          <div id="requestResult" class="request-result" hidden aria-live="polite">
+            <h4>आपका अनुरोध तैयार है</h4>
+            <p>संस्था को भेजने से पहले संदेश देखें। आपके WhatsApp या ईमेल ऐप में मसौदा खुलेगा; भेजना आपके हाथ में है।</p>
+            <pre id="requestText"></pre>
+            <div class="actions"><a class="btn whatsapp" id="requestWhatsapp" target="_blank" rel="noopener">WhatsApp पर खोलें</a><a class="btn outline" id="requestEmail">ईमेल में खोलें</a><button class="btn outline" id="copyRequest" type="button">कॉपी करें</button></div>
+            <p id="copyStatus" role="status"></p>
+          </div>
+          <noscript><p>फ़ॉर्म के लिए JavaScript चालू करें या नीचे दिए संपर्क का उपयोग करें।</p></noscript>
+        </div>
+        <aside class="portal-aside">
+          <div class="aside-box"><h3>Customer Registration / Login</h3><p>ऑनलाइन ग्राहक खाता, Customer ID और आवेदन स्थिति का सुरक्षित सिस्टम अभी सक्रिय नहीं है। फिलहाल संस्था से सीधे संपर्क करके पंजीकरण एवं स्थिति की जानकारी लें।</p><a class="btn outline" href="#contact">संपर्क जानकारी</a></div>
+          <div class="aside-box"><h3>किस प्रकार मदद मिलेगी?</h3><ul><li>सेवा की जानकारी</li><li>सदस्यता के लिए संपर्क</li><li>आवेदन की जानकारी</li><li>शिकायत एवं सुझाव</li></ul></div>
+        </aside>
+      </div>
     </section>
-
+    <section class="section support" id="support">
+      <div class="section-heading"><div><h2>QR एवं बैंक जानकारी</h2><p>संस्था का आधिकारिक संपर्क</p></div></div>
+      <div class="support-grid">
+        <div class="qr-card"><img src="assets/website-qr.png" alt="JAI EKTA SANGH की वेबसाइट खोलने के लिए QR कोड" width="180" height="180" loading="lazy"><div><h3>वेबसाइट QR Code</h3><p>स्कैन करके आधिकारिक वेबसाइट खोलें। यह भुगतान QR नहीं है।</p><a href="https://jai-ekta-sangh.github.io/">jai-ekta-sangh.github.io</a></div></div>
+        <div class="bank-card"><h3>Bank Account / Payment QR</h3><p>बैंक खाते और भुगतान QR की जानकारी संस्था के अधिकृत पदाधिकारी द्वारा सत्यापित किए जाने के बाद उपलब्ध होगी।</p><p class="muted">यहाँ कोई भुगतान QR या बैंक खाता संख्या प्रकाशित नहीं की गई है।</p><a class="btn outline" href="#contact">संस्था से जानकारी लें</a></div>
+      </div>
+    </section>
     <section class="section contact" id="contact">
-      <p class="eyebrow">हमसे बात करें</p><h2>संपर्क जानकारी</h2>
+      <div class="section-heading"><div><h2>संपर्क जानकारी</h2><p>मुख्य कार्यालय एवं जनसंपर्क</p></div></div>
       <div class="contact-grid">
-        <div class="contact-item"><span>📍</span><div><b>कार्यालय का पता</b><p>Village Rebar, Kutipisi,<br>Hazaribagh, Jharkhand – 825411</p></div></div>
-        <div class="contact-item"><span>📞</span><div><b>मोबाइल</b><p><a href="tel:+919650632374">9650632374</a></p></div></div>
-        <div class="contact-item"><span>✉️</span><div><b>ईमेल</b><p><a href="mailto:jaiektasangh@gmail.com">jaiektasangh@gmail.com</a></p></div></div>
+        <div class="contact-item"><span aria-hidden="true">📍</span><div><b>मुख्य कार्यालय का पता</b><p>Village Rebar, Kutipisi,<br>Hazaribagh, Jharkhand – 825411</p></div></div>
+        <div class="contact-item"><span aria-hidden="true">☎</span><div><b>मोबाइल / WhatsApp</b><p><a href="tel:+919650632374">9650632374</a></p><a href="https://wa.me/919650632374" target="_blank" rel="noopener">WhatsApp पर खोलें</a></div></div>
+        <div class="contact-item"><span aria-hidden="true">✉</span><div><b>ईमेल</b><p><a href="mailto:jaiektasangh@gmail.com">jaiektasangh@gmail.com</a></p></div></div>
       </div>
-      <div class="donation-note"><h3>संस्था को सहयोग दें</h3><p>दान या सहयोग करने से पहले संस्था से सीधे संपर्क करके भुगतान की आधिकारिक जानकारी की पुष्टि करें। इस शुरुआती वेबसाइट में बैंक खाता संख्या या QR कोड सार्वजनिक नहीं किया गया है।</p><a class="btn primary" href="https://wa.me/919650632374?text=Namaste%2C%20mujhe%20JAI%20EKTA%20SANGH%20ko%20sahyog%20karna%20hai." target="_blank" rel="noopener">Donation जानकारी के लिए संपर्क करें</a></div>
     </section>
   </main>
-
-  <footer><img src="logo.png" alt=""/><div><b>JAI EKTA SANGH</b></div><span class="copyright">© <span id="year"></span> JAI EKTA SANGH</span></footer>
-  <script src="app.js"></script>
+  <footer><img src="logo.png" alt=""><div><b>JAI EKTA SANGH</b><span>Registration No. 565 · 2009–2010</span></div><span class="copyright">© <span id="year"></span> JAI EKTA SANGH</span></footer>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
